@@ -12,11 +12,11 @@
 
 %define majorver %(echo %{version} | cut -d. -f 1-2)
 
-Summary:		The Music Player Daemon
+Summary:	The Music Player Daemon
 Name:		mpd
-Version:		0.25.1
-Release:		1
-License:		GPL-2.0-or-later
+Version:	0.25.2
+Release:	1
+License:	GPL-2.0-or-later
 Group:		Sound
 Url:		https://www.musicpd.org/
 Source0:	https://www.musicpd.org/download/mpd/%{majorver}/%{name}-%{version}.tar.xz
